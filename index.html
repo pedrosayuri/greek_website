@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="description"
+          content="Explore Greek culture, history, traditions, cuisine, values, and daily life that shaped Western civilization.">
+    <meta name="keywords"
+          content="Greek culture, Greece traditions, Greek history, Mediterranean lifestyle">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Greek Culture & Heritage</title>
+
+    <style>
+        :root {
+            --primary: #0d5eaf;
+            --secondary: #f4f7fb;
+            --accent: #e2b007;
+            --dark: #1f2933;
+            --text: #2c2c2c;
+            --radius: 14px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+            background-color: var(--secondary);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* ---------- HERO ---------- */
+        header.hero {
+            background:
+                linear-gradient(rgba(13,94,175,.78), rgba(13,94,175,.78)),
+                url("assets/image_01.png");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 130px 20px;
+        }
+
+        header.hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        header.hero p {
+            max-width: 820px;
+            margin: auto;
+            font-size: 1.15rem;
+        }
+
+        /* ---------- MAIN ---------- */
+        main {
+            max-width: 1150px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        section {
+            margin-bottom: 90px;
+        }
+
+        section h2 {
+            font-size: 2.1rem;
+            color: var(--primary);
+            margin-bottom: 24px;
+        }
+
+        section p {
+            max-width: 900px;
+        }
+
+        /* ---------- GRID ---------- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        article.card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,.08);
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+
+        article.card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(0,0,0,.12);
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figure img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        figcaption {
+            display: none;
+        }
+
+        .card-content {
+            padding: 28px;
+        }
+
+        .card-content h3 {
+            color: var(--primary);
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        /* ---------- QUOTE ---------- */
+        .quote {
+            background-color: var(--primary);
+            color: white;
+            padding: 70px 25px;
+            text-align: center;
+            font-size: 1.4rem;
+            font-style: italic;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background-color: var(--dark);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 35px 20px;
+            font-size: 0.9rem;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 768px) {
+            header.hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>Greek Culture & Heritage</h1>
+    <p>
+        Discover the traditions, values, history, and lifestyle of Greece —
+        a civilization that shaped the foundations of the modern world.
+    </p>
+</header>
+
+<main>
+
+    <section aria-label="Greek Culture Overview">
+        <h2>The Essence of Greek Culture</h2>
+        <p>
+            Greek culture reflects thousands of years of continuous history,
+            blending ancient traditions with modern Mediterranean life.
+            From philosophy and democracy to art, architecture, and social customs,
+            Greece has shaped the cultural foundations of Western civilization.
+        </p>
+        <p>
+            In contemporary Greece, strong family bonds, religious traditions,
+            and a deep appreciation for community and balance remain central
+            to everyday life.
+        </p>
+    </section>
+
+    <section aria-label="Key Cultural Pillars">
+        <h2>Key Pillars of Greek Life</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <figure>
+                    <img src="assets/image_02.png"
+                         alt="People socializing in a traditional Greek café"
+                         loading="lazy">
+                </figure>
+                <div class="card-content">
+                    <h3>Family & Social Life</h3>
+                    <p>
+                        Family lies at the heart of Greek society, often extending
+                        across generations. Regular meals and gatherings preserve
+                        strong emotional and cultural bonds.
+                    </p>
+                    <p>
+                        Social interaction thrives in cafés, village squares,
+                        and seaside tavernas.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/image_03.png"
+                         alt="Greek Orthodox Easter celebration with candles"
+                         loading="lazy">
+                </figure>
+                <div class="card-content">
+                    <h3>Religion & Traditions</h3>
+                    <p>
+                        The Greek Orthodox Church plays a central role in shaping
+                        customs, celebrations, and moral values.
+                    </p>
+                    <p>
+                        Easter is the most important religious event of the year,
+                        while name days often surpass birthdays in significance.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/image_04.png"
+                         alt="Traditional Greek moussaka dish"
+                         loading="lazy">
+                </figure>
+                <div class="card-content">
+                    <h3>Cuisine & Mediterranean Lifestyle</h3>
+                    <p>
+                        Greek cuisine focuses on freshness and balance, using
+                        olive oil, vegetables, herbs, seafood, and cheese.
+                    </p>
+                    <p>
+                        Meals are meant to be shared, enjoyed slowly,
+                        and experienced socially.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/image_05.png"
+                         alt="Traditional Greek dance at a festival"
+                         loading="lazy">
+                </figure>
+                <div class="card-content">
+                    <h3>Music, Dance & Festivals</h3>
+                    <p>
+                        Music and dance express regional identity and joy,
+                        playing a central role in weddings and celebrations.
+                    </p>
+                    <p>
+                        These traditions strengthen community bonds.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/image_06.png"
+                         alt="Warm hospitality in a Greek village"
+                         loading="lazy">
+                </figure>
+                <div class="card-content">
+                    <h3>Values & Hospitality</h3>
+                    <p>
+                        Hospitality, generosity, and respect define Greek culture.
+                        Welcoming guests is both an honor and a responsibility.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card">
+                <figure>
+                    <img src="assets/image_07.png"
+                         alt="The Parthenon on the Acropolis in Athens"
+                         loading="lazy">
+                </figure>
+                <div class="card-content">
+                    <h3>History & Cultural Legacy</h3>
+                    <p>
+                        Ancient Greece laid the foundations of philosophy,
+                        political thought, theatre, and architecture.
+                    </p>
+                    <p>
+                        Monuments and archaeological sites preserve this legacy.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<div class="quote">
+    “Greek culture is not only preserved in monuments, but lived daily through family,
+    tradition, hospitality, and the love of life.”
+</div>
+
+<footer>
+    <p>© 2026 Greek Culture & Heritage • Educational & Cultural Project</p>
+</footer>
+
+</body>
+</html>
